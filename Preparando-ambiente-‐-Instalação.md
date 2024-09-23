@@ -1,5 +1,3 @@
-# Preparando ambiente - Instalação
-
 Primeiro de tudo, instalação. Se em sua máquina já tiver o python instalado, então tudo certo :smile: 
 
 No entanto, o passo a passo a seguir é eficaz para ajudar aqueles que não possuem o Python instalado.
