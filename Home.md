@@ -1,4 +1,4 @@
-# Lógica de Programação com Python
+### Lógica de Programação com Python
 
 Esta Wiki tem como objetivo compartilhar estudos de lógica de programação utilizando a linguagem Python com exercícios práticos juntados durante cursos e colaborações.
 
