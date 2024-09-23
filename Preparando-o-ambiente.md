@@ -1,14 +1,12 @@
 ## Instalação
 
-rimeiro de tudo, instalação. Se em sua máquina já tiver o python instalado, então tudo certo :smile: 
-
-No entanto, o passo a passo a seguir é eficaz para ajudar aqueles que não possuem o Python instalado.
+Este passo a passo a seguir é eficaz para ajudar aqueles que não possuem o Python instalado.
 
 OBS: Também pode servir para quem não sabe (esqueceu) é só verificar se você tem o Python instalado na sua máquina.
 
-NO CMD:
+No CMD digite:
 
-Digite: python --version
+`python --version`
 
 O retorno esperado para (caso) você tiver o python instalado, seria o nome a versão: python3.11.2 
 
